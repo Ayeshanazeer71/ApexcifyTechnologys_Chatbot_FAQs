@@ -1,0 +1,48 @@
+{
+  "faqs": [
+    {
+      "question": "What is the battery life of the Smart Watch?",
+      "answer": "The Smart Watch has an impressive battery life of up to 7 days on a single charge with typical usage. With heavy usage including GPS and continuous heart rate monitoring, it can last up to 2 days."
+    },
+    {
+      "question": "Is the Smart Watch waterproof?",
+      "answer": "Yes! The Smart Watch is water-resistant up to 50 meters (5 ATM). You can wear it while swimming, showering, or doing water sports. However, it's not suitable for scuba diving or high-pressure water activities."
+    },
+    {
+      "question": "What health features does the Smart Watch have?",
+      "answer": "The Smart Watch includes comprehensive health tracking features: continuous heart rate monitoring, blood oxygen level (SpO2) measurement, sleep tracking with REM stages, stress monitoring, menstrual cycle tracking, and guided breathing exercises."
+    },
+    {
+      "question": "How do I pair the Smart Watch with my phone?",
+      "answer": "To pair your Smart Watch: 1) Download the Smart Watch app from the App Store or Google Play. 2) Turn on Bluetooth on your phone. 3) Open the app and tap 'Add Device'. 4) Follow the on-screen instructions to complete pairing. The watch will vibrate once successfully connected."
+    },
+    {
+      "question": "Can I change the watch bands?",
+      "answer": "Absolutely! The Smart Watch features quick-release bands that can be changed in seconds without any tools. We offer a variety of bands including silicone sport bands, leather bands, and stainless steel mesh bands in multiple colors."
+    },
+    {
+      "question": "Does the Smart Watch work with both iPhone and Android?",
+      "answer": "Yes, the Smart Watch is compatible with both iOS (iPhone 8 and later with iOS 13+) and Android devices (Android 7.0 and above). Full functionality is available on both platforms through our dedicated app."
+    },
+    {
+      "question": "What is the warranty period?",
+      "answer": "The Smart Watch comes with a standard 1-year manufacturer warranty covering defects in materials and workmanship. Extended warranty options are available for purchase at checkout or within 30 days of your purchase."
+    },
+    {
+      "question": "Can I receive notifications on the Smart Watch?",
+      "answer": "Yes! Once paired with your smartphone, you'll receive notifications for calls, texts, emails, calendar events, and app notifications directly on your Smart Watch. You can customize which apps send notifications in the Smart Watch app settings."
+    },
+    {
+      "question": "How accurate is the heart rate monitor?",
+      "answer": "The Smart Watch uses advanced optical sensors that provide medical-grade accuracy for heart rate monitoring. In independent testing, it shows 99% accuracy compared to chest strap monitors during rest and light activity, and 95% accuracy during intense workouts."
+    },
+    {
+      "question": "What is included in the box?",
+      "answer": "Your Smart Watch package includes: the Smart Watch device, a magnetic charging cable, a quick start guide, warranty information, and one silicone sport band (already attached). Additional bands can be purchased separately."
+    },
+    {
+      "question": "What is the warranty period?",
+      "answer": "The Smart Watch comes with a standard 1-year manufacturer warranty covering defects in materials and workmanship. Extended warranty options are available for purchase at checkout or within 30 days of your purchase."
+    }
+  ]
+}

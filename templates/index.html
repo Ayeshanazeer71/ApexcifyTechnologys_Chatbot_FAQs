@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Watch FAQ Chatbot - Get instant answers to your questions">
+    <title>Smart Watch FAQ Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Chat Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="bot-avatar">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <div class="header-text">
+                    <h1>Smart Watch Assistant</h1>
+                    <p class="status">
+                        <span class="status-indicator"></span>
+                        Online
+                    </p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Messages Container -->
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome Message -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>👋 Hello! I'm your Smart Watch Assistant. I'm here to answer your questions about our Smart Watch.</p>
+                    <p>Feel free to ask me about features, specifications, pricing, or anything else!</p>
+                </div>
+                <span class="timestamp" id="welcomeTimestamp"></span>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <form id="chatForm" class="chat-form">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    class="message-input" 
+                    placeholder="Type your question here..."
+                    autocomplete="off"
+                    required
+                    maxlength="500"
+                >
+                <button type="submit" class="send-button" id="sendButton" aria-label="Send message">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+            
+            <!-- Typing Indicator (Hidden by default) -->
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Quick Actions (Optional) -->
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-action-btn" data-question="What is the battery life?">
+                🔋 Battery Life
+            </button>
+            <button class="quick-action-btn" data-question="Is it waterproof?">
+                💧 Waterproof
+            </button>
+            <button class="quick-action-btn" data-question="What health features does it have?">
+                ❤️ Health Features
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/static/script.js"></script>
+</body>
+</html>
